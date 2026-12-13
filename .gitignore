@@ -1,0 +1,12 @@
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+
+# Exclude full-resolution local outputs and distribution zips from git history
+sets/
+dist-zips/
+raw_*/
+qa/
+.venv/
+node_modules/
+*.zip

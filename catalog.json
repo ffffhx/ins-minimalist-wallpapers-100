@@ -1,0 +1,5143 @@
+{
+  "title": "100 Ins Minimalist Wallpaper 3-Piece Sets",
+  "title_zh": "100 套纯代码原创 Ins 极简三端壁纸合集",
+  "version": "v1.0.0",
+  "repository": "ffffhx/ins-minimalist-wallpapers-100",
+  "repo_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100",
+  "release_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/tag/v1.0.0",
+  "pages_url": "https://ffffhx.github.io/ins-minimalist-wallpapers-100/",
+  "total_sets": 100,
+  "total_images": 300,
+  "total_hd_bytes": 231302320,
+  "devices": [
+    {
+      "key": "phone",
+      "label_zh": "手机竖屏",
+      "label_en": "iPhone / Mobile",
+      "width": 1290,
+      "height": 2796,
+      "ratio": "9:19.5",
+      "filename": "phone_1290x2796.jpg"
+    },
+    {
+      "key": "ipad_journal",
+      "label_zh": "iPad 手帐横屏",
+      "label_en": "iPad Journal",
+      "width": 2732,
+      "height": 2048,
+      "ratio": "4:3",
+      "filename": "ipad_journal_2732x2048.jpg"
+    },
+    {
+      "key": "desktop",
+      "label_zh": "4K 电脑宽屏",
+      "label_en": "4K Desktop",
+      "width": 3840,
+      "height": 2160,
+      "ratio": "16:9",
+      "filename": "desktop_3840x2160.jpg"
+    }
+  ],
+  "complete_zip": {
+    "filename": "ins-minimalist-wallpapers-100-complete.zip",
+    "bytes": 231457436,
+    "size_mb": 220.74,
+    "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+  },
+  "batches": [
+    {
+      "id": "01",
+      "label_zh": "Batch 01 · 奶油韩系 & 法式莫兰迪 (001–020)",
+      "label_en": "Batch 01 · Korean Cream & Morandi Architecture (001–020)",
+      "image": "previews/batch_01.jpg",
+      "collections": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "id": "02",
+      "label_zh": "Batch 02 · 治愈蓝调云海 & 侘寂植物 (021–040)",
+      "label_en": "Batch 02 · Healing Blue Sky & Wabi-Sabi Botanical (021–040)",
+      "image": "previews/batch_02.jpg",
+      "collections": [
+        "03",
+        "04"
+      ]
+    },
+    {
+      "id": "03",
+      "label_zh": "Batch 03 · 液态玻璃极光 & 深夜治愈猫猫 (041–060)",
+      "label_en": "Batch 03 · Liquid Glass Aurora & Midnight Cozy Cats (041–060)",
+      "image": "previews/batch_03.jpg",
+      "collections": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "id": "04",
+      "label_zh": "Batch 04 · 复古富士青橙 & 日系手绘甜品 (061–080)",
+      "label_en": "Batch 04 · Retro Fuji Coastal & Japanese Sweets (061–080)",
+      "image": "previews/batch_04.jpg",
+      "collections": [
+        "07",
+        "08"
+      ]
+    },
+    {
+      "id": "05",
+      "label_zh": "Batch 05 · 极简暗黑星轨 & 柔光梦境花房 (081–100)",
+      "label_en": "Batch 05 · OLED Dark Peaks & Dreamcore Glasshouse (081–100)",
+      "image": "previews/batch_05.jpg",
+      "collections": [
+        "09",
+        "10"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "01",
+      "slug": "korean-cream",
+      "name_zh": "奶油韩系极简插画",
+      "name_en": "Korean Cream Minimalism",
+      "description_zh": "奶油黄油、晨光咖啡、柔焦陶壶与亚麻留白",
+      "range": "001–010",
+      "count": 10,
+      "preview_image": "previews/batch_01.jpg",
+      "zip_filename": "collection-01-korean-cream.zip",
+      "zip_bytes": 22938808,
+      "zip_size_mb": 21.88,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip"
+    },
+    {
+      "id": "02",
+      "slug": "morandi-architecture",
+      "name_zh": "法式莫兰迪几何与建筑光影",
+      "name_en": "French Morandi & Architectural Light",
+      "description_zh": "陶土拱门、洞石阶梯、包豪斯几何与午后斜影",
+      "range": "011–020",
+      "count": 10,
+      "preview_image": "previews/batch_01.jpg",
+      "zip_filename": "collection-02-morandi-architecture.zip",
+      "zip_bytes": 18219982,
+      "zip_size_mb": 17.38,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip"
+    },
+    {
+      "id": "03",
+      "slug": "healing-blue-sky",
+      "name_zh": "治愈系蓝调云海与夏日海景",
+      "name_en": "Healing Blue Clouds & Summer Sea",
+      "description_zh": "积雨云海、镰仓电车窗景、汽水蓝天与清澈海面",
+      "range": "021–030",
+      "count": 10,
+      "preview_image": "previews/batch_02.jpg",
+      "zip_filename": "collection-03-healing-blue-sky.zip",
+      "zip_bytes": 20500357,
+      "zip_size_mb": 19.55,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip"
+    },
+    {
+      "id": "04",
+      "slug": "wabisabi-botanical",
+      "name_zh": "极简植物线条与侘寂标本",
+      "name_en": "Wabi-Sabi Botanical & Line Art",
+      "description_zh": "宣纸肌理、单线植物剪影、枯枝茶席与静谧标本",
+      "range": "031–040",
+      "count": 10,
+      "preview_image": "previews/batch_02.jpg",
+      "zip_filename": "collection-04-wabisabi-botanical.zip",
+      "zip_bytes": 22920470,
+      "zip_size_mb": 21.86,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip"
+    },
+    {
+      "id": "05",
+      "slug": "liquid-glass-aurora",
+      "name_zh": "液态玻璃与极光弥散渐变",
+      "name_en": "Liquid Glass & Aurora Gradients",
+      "description_zh": "长虹玻璃、蛋白石光晕、弥散渐变与暗色极光棱镜",
+      "range": "041–050",
+      "count": 10,
+      "preview_image": "previews/batch_03.jpg",
+      "zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "zip_bytes": 23581165,
+      "zip_size_mb": 22.49,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip"
+    },
+    {
+      "id": "06",
+      "slug": "midnight-cozy-cats",
+      "name_zh": "深夜治愈猫猫与书房小角落",
+      "name_en": "Midnight Cozy Cats & Study Nooks",
+      "description_zh": "台灯暖光、窗边打盹小猫、黑胶唱片与雨夜书桌",
+      "range": "051–060",
+      "count": 10,
+      "preview_image": "previews/batch_03.jpg",
+      "zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "zip_bytes": 32573215,
+      "zip_size_mb": 31.06,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip"
+    },
+    {
+      "id": "07",
+      "slug": "retro-fuji-coastal",
+      "name_zh": "复古胶片富士青橙与海滨极简",
+      "name_en": "Retro Fuji Film & Coastal Minimal",
+      "description_zh": "富士青橙颗粒、海岸公路、粉紫泳池与孤影棕榈",
+      "range": "061–070",
+      "count": 10,
+      "preview_image": "previews/batch_04.jpg",
+      "zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "zip_bytes": 26293601,
+      "zip_size_mb": 25.08,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip"
+    },
+    {
+      "id": "08",
+      "slug": "japanese-journal-sweets",
+      "name_zh": "日系手绘软萌甜品与文具手帐风",
+      "name_en": "Japanese Illustrated Sweets & Stationery",
+      "description_zh": "水彩甜点、胶带贴纸、手帐方格与软萌文具小景",
+      "range": "071–080",
+      "count": 10,
+      "preview_image": "previews/batch_04.jpg",
+      "zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "zip_bytes": 27251418,
+      "zip_size_mb": 25.99,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip"
+    },
+    {
+      "id": "09",
+      "slug": "dark-moon-peaks",
+      "name_zh": "极简暗黑山峦与月相星轨",
+      "name_en": "OLED Dark Peaks & Lunar Trails",
+      "description_zh": "深邃 OLED 纯黑、新月孤峰、金丝星轨与午夜沙丘",
+      "range": "081–090",
+      "count": 10,
+      "preview_image": "previews/batch_05.jpg",
+      "zip_filename": "collection-09-dark-moon-peaks.zip",
+      "zip_bytes": 17945018,
+      "zip_size_mb": 17.11,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip"
+    },
+    {
+      "id": "10",
+      "slug": "dreamcore-minimal",
+      "name_zh": "柔光花房与超现实梦境",
+      "name_en": "Soft Glasshouse & Dreamcore Minimal",
+      "description_zh": "玻璃花房、云端天梯、珍珠月穹与虹彩梦核空间",
+      "range": "091–100",
+      "count": 10,
+      "preview_image": "previews/batch_05.jpg",
+      "zip_filename": "collection-10-dreamcore-minimal.zip",
+      "zip_bytes": 19209600,
+      "zip_size_mb": 18.32,
+      "download_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip"
+    }
+  ],
+  "sets": [
+    {
+      "id": "001",
+      "slug": "butter-morning-latte",
+      "dir_name": "001-butter-morning-latte",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "黄油晨光拿铁",
+      "title_en": "Butter Morning Latte",
+      "palette": [
+        "#FAF5EB",
+        "#F5E1A4",
+        "#D8B084",
+        "#B88C64",
+        "#6E5849"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "butter-yellow",
+        "cafe-morning",
+        "window-shadow"
+      ],
+      "thumb": "thumbs/001.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 508492
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 742954
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1007919
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "002",
+      "slug": "croissant-linen-plate",
+      "dir_name": "002-croissant-linen-plate",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "可颂亚麻早茶",
+      "title_en": "Croissant on Linen Plate",
+      "palette": [
+        "#FBF6EC",
+        "#F3DC99",
+        "#D79A5B",
+        "#E6D5BD",
+        "#7D624D"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "croissant",
+        "slow-living",
+        "warm-beige"
+      ],
+      "thumb": "thumbs/002.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 510296
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 752573
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1043855
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "003",
+      "slug": "cream-tulip-pitcher",
+      "dir_name": "003-cream-tulip-pitcher",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "奶油郁金香陶壶",
+      "title_en": "Cream Tulip Ceramic Pitcher",
+      "palette": [
+        "#FAF4E8",
+        "#F4DF9B",
+        "#EFC7BA",
+        "#AFC0A3",
+        "#8E7B68"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "tulip",
+        "botanical",
+        "ceramic-vase"
+      ],
+      "thumb": "thumbs/003.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 555930
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 814589
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1124917
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "004",
+      "slug": "sunlit-window-curtain",
+      "dir_name": "004-sunlit-window-curtain",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "晨光纱帘窗影",
+      "title_en": "Sunlit Sheer Curtain Shadow",
+      "palette": [
+        "#FCF8F0",
+        "#EFE3CE",
+        "#F2DC9B",
+        "#D2C1A8",
+        "#9D8B76"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "window-shadow",
+        "sun-logging",
+        "cozy-room"
+      ],
+      "thumb": "thumbs/004.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 502950
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 729833
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1011247
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "005",
+      "slug": "matcha-glass-afternoon",
+      "dir_name": "005-matcha-glass-afternoon",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "午后冰抹茶拿铁",
+      "title_en": "Afternoon Iced Matcha Glass",
+      "palette": [
+        "#FAF6EC",
+        "#C2CFAF",
+        "#93A882",
+        "#E8DAC2",
+        "#7C6E5D"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "matcha",
+        "cafe-aesthetic",
+        "pastel-green"
+      ],
+      "thumb": "thumbs/005.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 481668
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 718219
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 983318
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "006",
+      "slug": "peach-fig-still-life",
+      "dir_name": "006-peach-fig-still-life",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "白桃无花果静物",
+      "title_en": "White Peach and Fig Still Life",
+      "palette": [
+        "#FBF5EB",
+        "#F2C6B6",
+        "#A47B82",
+        "#B5C2A4",
+        "#DFCEB6"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "still-life",
+        "fruit-illustration",
+        "soft-pastel"
+      ],
+      "thumb": "thumbs/006.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 516285
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 758218
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1031441
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "007",
+      "slug": "open-book-tea-corner",
+      "dir_name": "007-open-book-tea-corner",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "翻开的诗集茶角",
+      "title_en": "Open Book and Chamomile Tea",
+      "palette": [
+        "#FAF4E9",
+        "#F3DC96",
+        "#E5D3B8",
+        "#C8A46B",
+        "#7A6A5B"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "reading-nook",
+        "chamomile-tea",
+        "cozy-minimal"
+      ],
+      "thumb": "thumbs/007.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 496996
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 747048
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1021908
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "008",
+      "slug": "sleepy-cream-cat-sunbeam",
+      "dir_name": "008-sleepy-cream-cat-sunbeam",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "阳光窗台瞌睡猫",
+      "title_en": "Sleepy Cream Cat in Sunbeam",
+      "palette": [
+        "#FAF5EB",
+        "#F5DFA0",
+        "#E4B887",
+        "#E6D8C3",
+        "#8A7460"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "sleepy-cat",
+        "sunbeam",
+        "healing-art"
+      ],
+      "thumb": "thumbs/008.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 510547
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 735403
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1007433
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "009",
+      "slug": "vintage-record-candle",
+      "dir_name": "009-vintage-record-candle",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "黑胶唱片与香薰蜡烛",
+      "title_en": "Vinyl and Taper Candle Corner",
+      "palette": [
+        "#F9F3E7",
+        "#F2D98F",
+        "#D9C3A8",
+        "#AAB89E",
+        "#6F6257"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "vinyl-corner",
+        "taper-candle",
+        "slow-living"
+      ],
+      "thumb": "thumbs/009.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 537892
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 777275
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1059093
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "010",
+      "slug": "strawberry-cream-cake",
+      "dir_name": "010-strawberry-cream-cake",
+      "collection_id": "01",
+      "collection_slug": "korean-cream",
+      "collection_zh": "奶油韩系极简插画",
+      "collection_en": "Korean Cream Minimalism",
+      "title_zh": "奶油草莓短蛋糕",
+      "title_en": "Cream Strawberry Shortcake",
+      "palette": [
+        "#FCF7EE",
+        "#F4DF9E",
+        "#E18D82",
+        "#B5C3A2",
+        "#8E7563"
+      ],
+      "style_tags": [
+        "korean-minimalist",
+        "cream-gouache",
+        "korean-cafe",
+        "strawberry-cake",
+        "sweet-minimal"
+      ],
+      "thumb": "thumbs/010.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 504919
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 732424
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 999899
+        }
+      },
+      "collection_zip_filename": "collection-01-korean-cream.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-01-korean-cream.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "011",
+      "slug": "mediterranean-terracotta-arch",
+      "dir_name": "011-mediterranean-terracotta-arch",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "地中海陶土拱门日光",
+      "title_en": "Mediterranean Terracotta Arch",
+      "palette": [
+        "#EFE8DC",
+        "#C97A57",
+        "#DECDB9",
+        "#9A8472",
+        "#6C5B4E"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "mediterranean-arch",
+        "terracotta",
+        "architectural-shadow",
+        "limewash"
+      ],
+      "thumb": "thumbs/011.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 342278
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 707507
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 771477
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "012",
+      "slug": "bauhaus-sage-semicircles",
+      "dir_name": "012-bauhaus-sage-semicircles",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "包豪斯鼠尾草几何",
+      "title_en": "Bauhaus Sage and Sand Geometry",
+      "palette": [
+        "#EDE6DA",
+        "#97A693",
+        "#C77D5B",
+        "#D8CBB8",
+        "#777066"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "bauhaus-minimal",
+        "sage-green",
+        "geometric-relief",
+        "plaster-texture"
+      ],
+      "thumb": "thumbs/012.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 330685
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 695852
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 758165
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "013",
+      "slug": "travertine-staircase-shadow",
+      "dir_name": "013-travertine-staircase-shadow",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "洞石阶梯光影",
+      "title_en": "Travertine Staircase and Shadow",
+      "palette": [
+        "#EDE5D8",
+        "#D6C8B4",
+        "#B8A792",
+        "#8D7F70",
+        "#685E54"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "travertine",
+        "architectural-shadow",
+        "warm-minimalism",
+        "monolithic"
+      ],
+      "thumb": "thumbs/013.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 374716
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 719850
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 805897
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "014",
+      "slug": "french-plaster-niche-vase",
+      "dir_name": "014-french-plaster-niche-vase",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "法式壁龛陶瓶",
+      "title_en": "French Plaster Niche and Amphora",
+      "palette": [
+        "#EEE7DC",
+        "#DFD3C1",
+        "#BE7352",
+        "#9D8B7B",
+        "#71655B"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "venetian-plaster",
+        "wall-niche",
+        "terracotta-vase",
+        "golden-hour"
+      ],
+      "thumb": "thumbs/014.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 334682
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 699786
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 754974
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "015",
+      "slug": "terrazzo-colorblock-balance",
+      "dir_name": "015-terrazzo-colorblock-balance",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "水磨石莫兰迪平衡",
+      "title_en": "Terrazzo and Morandi Color-Block",
+      "palette": [
+        "#EFE9DF",
+        "#9DA997",
+        "#C67E5D",
+        "#D6C7B3",
+        "#7F776F"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "terrazzo",
+        "bauhaus-geometry",
+        "sage-terracotta",
+        "tactile-minimal"
+      ],
+      "thumb": "thumbs/015.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 342667
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 711341
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 778017
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "016",
+      "slug": "palm-shadow-limewash-wall",
+      "dir_name": "016-palm-shadow-limewash-wall",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "棕榈剪影石灰墙",
+      "title_en": "Palm Shadow on Limewash Wall",
+      "palette": [
+        "#F1EBE0",
+        "#DFD4C3",
+        "#BEB09C",
+        "#94887A",
+        "#6E655C"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "limewash-wall",
+        "palm-shadow",
+        "french-riviera",
+        "negative-space"
+      ],
+      "thumb": "thumbs/016.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 337073
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 696530
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 767894
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "017",
+      "slug": "sage-colonnade-courtyard",
+      "dir_name": "017-sage-colonnade-courtyard",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "鼠尾草绿回廊庭院",
+      "title_en": "Sage Colonnade Courtyard",
+      "palette": [
+        "#ECE6DB",
+        "#95A592",
+        "#7C8D7B",
+        "#D9CBB6",
+        "#B98A68"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "sage-green",
+        "colonnade",
+        "mediterranean-arch",
+        "sunlit-architecture"
+      ],
+      "thumb": "thumbs/017.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 360569
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 707236
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 770658
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "018",
+      "slug": "ochre-dome-geometry",
+      "dir_name": "018-ochre-dome-geometry",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "赭石穹顶与圆窗",
+      "title_en": "Ochre Dome and Ocular Light",
+      "palette": [
+        "#EFE8DC",
+        "#CFA974",
+        "#C98567",
+        "#D9CBB7",
+        "#7D7064"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "bauhaus-minimal",
+        "ochre-plaster",
+        "ocular-light",
+        "architectural-curves"
+      ],
+      "thumb": "thumbs/018.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 335678
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 692997
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 757265
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "019",
+      "slug": "olive-branch-travertine-plinth",
+      "dir_name": "019-olive-branch-travertine-plinth",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "橄榄枝与洞石基座",
+      "title_en": "Olive Branch on Travertine Plinth",
+      "palette": [
+        "#ECE6DC",
+        "#A3B09D",
+        "#D8CAB6",
+        "#8B9685",
+        "#766D63"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "travertine",
+        "sage-plaster",
+        "olive-branch",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/019.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 339902
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 708176
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 779779
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "020",
+      "slug": "morandi-sunset-corridor",
+      "dir_name": "020-morandi-sunset-corridor",
+      "collection_id": "02",
+      "collection_slug": "morandi-architecture",
+      "collection_zh": "法式莫兰迪几何与建筑光影",
+      "collection_en": "French Morandi & Architectural Light",
+      "title_zh": "莫兰迪日落几何长廊",
+      "title_en": "Morandi Sunset Geometric Corridor",
+      "palette": [
+        "#EFE7DB",
+        "#CE8969",
+        "#9CA69A",
+        "#D9C3AD",
+        "#766960"
+      ],
+      "style_tags": [
+        "french-morandi",
+        "sunset-arches",
+        "terracotta-sage",
+        "geometric-corridor",
+        "editorial-minimal"
+      ],
+      "thumb": "thumbs/020.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 344494
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 712987
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 766400
+        }
+      },
+      "collection_zip_filename": "collection-02-morandi-architecture.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-02-morandi-architecture.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "021",
+      "slug": "macaron-cumulus-dream",
+      "dir_name": "021-macaron-cumulus-dream",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "马卡龙积雨云梦",
+      "title_en": "Macaron Cumulus Dream",
+      "palette": [
+        "#7BB8E8",
+        "#B7D9F4",
+        "#F7C9D4",
+        "#FCE5D2",
+        "#62B3C7"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "macaron-clouds",
+        "shinkai-sky",
+        "cumulonimbus",
+        "summer-sea"
+      ],
+      "thumb": "thumbs/021.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 387240
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 974962
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 907866
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "022",
+      "slug": "seaside-train-window",
+      "dir_name": "022-seaside-train-window",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "海边电车窗景",
+      "title_en": "Seaside Train Window",
+      "palette": [
+        "#58A8E0",
+        "#AEE0F5",
+        "#F7F9FB",
+        "#367BB5",
+        "#D8C5A8"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "seaside-train",
+        "kamakura-vibe",
+        "sheer-curtain",
+        "summer-ocean"
+      ],
+      "thumb": "thumbs/022.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 416030
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 872761
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 914144
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "023",
+      "slug": "ramune-soda-sky",
+      "dir_name": "023-ramune-soda-sky",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "汽水蓝夏日天际",
+      "title_en": "Ramune Soda Sky",
+      "palette": [
+        "#66C4E8",
+        "#A9E4EF",
+        "#D9F4F2",
+        "#FFFFFF",
+        "#4AA8C8"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "ramune-soda",
+        "mint-aqua",
+        "airy-sky",
+        "minimal-summer"
+      ],
+      "thumb": "thumbs/023.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 391136
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 918017
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 800770
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "024",
+      "slug": "peach-horizon-dusk",
+      "dir_name": "024-peach-horizon-dusk",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "温柔粉橘日落海平线",
+      "title_en": "Gentle Peach Sunset Horizon",
+      "palette": [
+        "#7E94C9",
+        "#B4B7DF",
+        "#F6BFA8",
+        "#FADCC5",
+        "#6B7FA6"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "peach-sunset",
+        "pastel-dusk",
+        "calm-horizon",
+        "shinkai-twilight"
+      ],
+      "thumb": "thumbs/024.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 386285
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1002613
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 990972
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "025",
+      "slug": "cloud-sea-over-isles",
+      "dir_name": "025-cloud-sea-over-isles",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "蓝调云海浮光",
+      "title_en": "Azure Sea of Clouds",
+      "palette": [
+        "#6CA9DF",
+        "#B4D6F2",
+        "#EDF4FA",
+        "#F5DCE0",
+        "#8CB9E3"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "sea-of-clouds",
+        "god-rays",
+        "dreamy-sky",
+        "airy-minimal"
+      ],
+      "thumb": "thumbs/025.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 180832
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 648551
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 377506
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "026",
+      "slug": "coastal-meadow-breeze",
+      "dir_name": "026-coastal-meadow-breeze",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "海风草坡与白帆",
+      "title_en": "Coastal Meadow Breeze",
+      "palette": [
+        "#5EAEE3",
+        "#B9E1F6",
+        "#9BC28C",
+        "#3F86BF",
+        "#F7F8F4"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "coastal-meadow",
+        "white-sail",
+        "summer-breeze",
+        "anime-scenery"
+      ],
+      "thumb": "thumbs/026.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 458101
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 960802
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 912926
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "027",
+      "slug": "lavender-twilight-clouds",
+      "dir_name": "027-lavender-twilight-clouds",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "暮色紫蓝云层",
+      "title_en": "Lavender Twilight Clouds",
+      "palette": [
+        "#6D7CB8",
+        "#A7A5D6",
+        "#EBC1C8",
+        "#F4D6C8",
+        "#4D5B8C"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "lavender-sky",
+        "magic-hour",
+        "rose-gold-clouds",
+        "quiet-sea"
+      ],
+      "thumb": "thumbs/027.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 407596
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1012147
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 971841
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "028",
+      "slug": "glass-sea-jetty",
+      "dir_name": "028-glass-sea-jetty",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "玻璃海木栈道",
+      "title_en": "Glass Sea Wooden Jetty",
+      "palette": [
+        "#6FC7DF",
+        "#B8E8F2",
+        "#E9F6F9",
+        "#D4C2AC",
+        "#4CA8C2"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "glass-sea",
+        "wooden-jetty",
+        "aqua-reflection",
+        "summer-minimal"
+      ],
+      "thumb": "thumbs/028.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 304172
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 831880
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 738173
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "029",
+      "slug": "crescent-dawn-mist",
+      "dir_name": "029-crescent-dawn-mist",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "微明新月海雾",
+      "title_en": "Crescent Dawn Sea Mist",
+      "palette": [
+        "#92BCE2",
+        "#CBE0F2",
+        "#F4D9DF",
+        "#E5EEF4",
+        "#7AA3C4"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "crescent-moon",
+        "dawn-mist",
+        "pastel-horizon",
+        "serene-minimal"
+      ],
+      "thumb": "thumbs/029.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 277630
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 797563
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 642034
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "030",
+      "slug": "summer-lighthouse-bay",
+      "dir_name": "030-summer-lighthouse-bay",
+      "collection_id": "03",
+      "collection_slug": "healing-blue-sky",
+      "collection_zh": "治愈系蓝调云海与夏日海景",
+      "collection_en": "Healing Blue Clouds & Summer Sea",
+      "title_zh": "夏日白灯塔海湾",
+      "title_en": "Summer White Lighthouse Bay",
+      "palette": [
+        "#5BAEE2",
+        "#A8DCF2",
+        "#F8FAFB",
+        "#4FAAB8",
+        "#C8C2B4"
+      ],
+      "style_tags": [
+        "healing-blue",
+        "white-lighthouse",
+        "aquamarine-bay",
+        "summer-clouds",
+        "ins-healing"
+      ],
+      "thumb": "thumbs/030.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 273383
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 891949
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 837953
+        }
+      },
+      "collection_zip_filename": "collection-03-healing-blue-sky.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-03-healing-blue-sky.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "031",
+      "slug": "eucalyptus-linen-line",
+      "dir_name": "031-eucalyptus-linen-line",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "暖亚麻尤加利单线",
+      "title_en": "Eucalyptus Single-Line on Linen",
+      "palette": [
+        "#EFE8DC",
+        "#E4DAC8",
+        "#3E3B36",
+        "#8B9582",
+        "#C9BFA9"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "single-line-art",
+        "eucalyptus",
+        "warm-linen",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/031.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 431391
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 806562
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 921879
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "032",
+      "slug": "olive-branch-wabisabi",
+      "dir_name": "032-olive-branch-wabisabi",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "侘寂橄榄枝素描",
+      "title_en": "Wabi-Sabi Olive Branch Sketch",
+      "palette": [
+        "#F3EDE2",
+        "#E5DCCB",
+        "#635648",
+        "#8B9477",
+        "#C5B9A5"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "olive-branch",
+        "sepia-line",
+        "cotton-paper",
+        "japandi"
+      ],
+      "thumb": "thumbs/032.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 478885
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 873135
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1014452
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "033",
+      "slug": "pressed-cosmos-herbarium",
+      "dir_name": "033-pressed-cosmos-herbarium",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "压花秋英标本",
+      "title_en": "Pressed Cosmos Herbarium",
+      "palette": [
+        "#EFE7D9",
+        "#E5D8C5",
+        "#D6B7AE",
+        "#8E8774",
+        "#6B5E4E"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "pressed-flower",
+        "cosmos",
+        "washi-paper",
+        "herbarium"
+      ],
+      "thumb": "thumbs/033.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 447294
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 815348
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 979141
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "034",
+      "slug": "ginkgo-leaf-shadow",
+      "dir_name": "034-ginkgo-leaf-shadow",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "银杏叶光影留白",
+      "title_en": "Ginkgo Leaf Shadow Minimalism",
+      "palette": [
+        "#F1EBE0",
+        "#DFD4C1",
+        "#C6AE7A",
+        "#9E9484",
+        "#6E6557"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "ginkgo-leaf",
+        "window-shadow",
+        "warm-plaster",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/034.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 442349
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 819956
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 946767
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "035",
+      "slug": "dried-pampas-washi",
+      "dir_name": "035-dried-pampas-washi",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "枯芦苇和纸静物",
+      "title_en": "Dried Pampas on Washi",
+      "palette": [
+        "#F4EFE6",
+        "#E4DAC9",
+        "#C5B39A",
+        "#9C8D78",
+        "#736555"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "dried-pampas",
+        "washi-texture",
+        "oatmeal-neutral",
+        "zen-minimal"
+      ],
+      "thumb": "thumbs/035.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 508169
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 903638
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1077739
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "036",
+      "slug": "fern-frond-fine-ink",
+      "dir_name": "036-fern-frond-fine-ink",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "蕨类纤细墨线",
+      "title_en": "Delicate Fern Fine-Line Ink",
+      "palette": [
+        "#F2ECE1",
+        "#E6DDCE",
+        "#3A332D",
+        "#7F7A6E",
+        "#CBBFA9"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "fern-frond",
+        "fine-ink-line",
+        "cream-linen",
+        "negative-space"
+      ],
+      "thumb": "thumbs/036.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 547968
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 959947
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1121773
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "037",
+      "slug": "dried-hydrangea-specimen",
+      "dir_name": "037-dried-hydrangea-specimen",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "干绣球侘寂标本",
+      "title_en": "Dried Hydrangea Wabi-Sabi",
+      "palette": [
+        "#EEE6D8",
+        "#DFD3C0",
+        "#9EA79A",
+        "#C4ADA6",
+        "#786E62"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "dried-hydrangea",
+        "herbarium",
+        "raw-linen",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/037.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 439032
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 809400
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 931250
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "038",
+      "slug": "magnolia-twig-minimal",
+      "dir_name": "038-magnolia-twig-minimal",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "木兰枯枝单线",
+      "title_en": "Minimalist Magnolia Twig",
+      "palette": [
+        "#EFE9DF",
+        "#E1D8C9",
+        "#46423D",
+        "#B8AEA0",
+        "#8B8175"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "magnolia-twig",
+        "zen-line-art",
+        "limewash-paper",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/038.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 462061
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 869598
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1013842
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "039",
+      "slug": "wild-poppy-contour",
+      "dir_name": "039-wild-poppy-contour",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "虞美人轮廓线稿",
+      "title_en": "Wild Poppy Contour Line",
+      "palette": [
+        "#F5EFE6",
+        "#E8DEC9",
+        "#443D37",
+        "#D4B0A2",
+        "#9A8F82"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "poppy-contour",
+        "single-line-art",
+        "terracotta-wash",
+        "cotton-paper"
+      ],
+      "thumb": "thumbs/039.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 440927
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 814567
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 944524
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "040",
+      "slug": "mimosa-pressed-linen",
+      "dir_name": "040-mimosa-pressed-linen",
+      "collection_id": "04",
+      "collection_slug": "wabisabi-botanical",
+      "collection_zh": "极简植物线条与侘寂标本",
+      "collection_en": "Wabi-Sabi Botanical & Line Art",
+      "title_zh": "金合欢干枝亚麻",
+      "title_en": "Pressed Mimosa Sprig on Linen",
+      "palette": [
+        "#EFE7D9",
+        "#E2D6C3",
+        "#D8BE78",
+        "#8D967E",
+        "#7B6E5B"
+      ],
+      "style_tags": [
+        "minimal-botanical",
+        "dried-mimosa",
+        "pressed-botanical",
+        "woven-linen",
+        "wabi-sabi"
+      ],
+      "thumb": "thumbs/040.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 412383
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 781213
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 892468
+        }
+      },
+      "collection_zip_filename": "collection-04-wabisabi-botanical.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-04-wabisabi-botanical.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "041",
+      "slug": "opal-silk-aura",
+      "dir_name": "041-opal-silk-aura",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "蛋白石丝绸光晕",
+      "title_en": "Opal Silk Aura",
+      "palette": [
+        "#FAF8F4",
+        "#F4D9CC",
+        "#DDD4F0",
+        "#CBE7F0",
+        "#EAE4DC"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "aura-gradient",
+        "light-mode",
+        "opal-silk",
+        "apple-minimal"
+      ],
+      "thumb": "thumbs/041.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 318244
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1076757
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 680907
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "042",
+      "slug": "obsidian-aurora-prism",
+      "dir_name": "042-obsidian-aurora-prism",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "黑曜石极光棱镜",
+      "title_en": "Obsidian Aurora Prism",
+      "palette": [
+        "#0A0D12",
+        "#132933",
+        "#1E7F74",
+        "#2F66B0",
+        "#A6E3DC"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "aurora-prism",
+        "dark-mode",
+        "linear-aesthetic",
+        "obsidian"
+      ],
+      "thumb": "thumbs/042.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 444374
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1224438
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 993230
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "043",
+      "slug": "fluted-glass-sunrise",
+      "dir_name": "043-fluted-glass-sunrise",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "长虹玻璃晨光",
+      "title_en": "Fluted Glass Sunrise",
+      "palette": [
+        "#FBF7F2",
+        "#F7C5AD",
+        "#F3B6C2",
+        "#FCE7C0",
+        "#E8D5C8"
+      ],
+      "style_tags": [
+        "fluted-glass",
+        "reeded-glass",
+        "light-mode",
+        "sunrise-aura",
+        "architectural-minimal"
+      ],
+      "thumb": "thumbs/043.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 401542
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1189075
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 935370
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "044",
+      "slug": "cobalt-liquid-wave",
+      "dir_name": "044-cobalt-liquid-wave",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "钴蓝液态波澜",
+      "title_en": "Cobalt Liquid Wave",
+      "palette": [
+        "#090D1C",
+        "#132354",
+        "#2457D6",
+        "#58A6FF",
+        "#BCE3FF"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "molten-wave",
+        "dark-mode",
+        "cobalt-blue",
+        "apple-minimal"
+      ],
+      "thumb": "thumbs/044.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 390574
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1185521
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 918405
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "045",
+      "slug": "glacial-mint-refraction",
+      "dir_name": "045-glacial-mint-refraction",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "冰川薄荷折射",
+      "title_en": "Glacial Mint Refraction",
+      "palette": [
+        "#F6FAF9",
+        "#CFEAE2",
+        "#A9D3C7",
+        "#DCEEEB",
+        "#88B0A7"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "frosted-crystal",
+        "light-mode",
+        "glacial-mint",
+        "serene-minimal"
+      ],
+      "thumb": "thumbs/045.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 331995
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1086700
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 713167
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "046",
+      "slug": "violet-nebula-veil",
+      "dir_name": "046-violet-nebula-veil",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "暮紫星云薄纱",
+      "title_en": "Violet Nebula Veil",
+      "palette": [
+        "#0D0914",
+        "#2A1845",
+        "#6B3FA0",
+        "#C064A8",
+        "#E9BFA0"
+      ],
+      "style_tags": [
+        "silk-aura",
+        "smoked-glass",
+        "dark-mode",
+        "ultraviolet",
+        "linear-aesthetic"
+      ],
+      "thumb": "thumbs/046.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 399566
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1138218
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 867108
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "047",
+      "slug": "champagne-pearl-lens",
+      "dir_name": "047-champagne-pearl-lens",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "香槟珍珠透镜",
+      "title_en": "Champagne Pearl Lens",
+      "palette": [
+        "#FAF6F0",
+        "#EFE2D0",
+        "#E7CFC2",
+        "#D5B9A5",
+        "#BFA694"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "optical-lens",
+        "light-mode",
+        "champagne-pearl",
+        "luxury-minimal"
+      ],
+      "thumb": "thumbs/047.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 322075
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1095885
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 705303
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "048",
+      "slug": "amber-eclipse-glass",
+      "dir_name": "048-amber-eclipse-glass",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "琥珀日蚀琉璃",
+      "title_en": "Amber Eclipse Glass",
+      "palette": [
+        "#110D0A",
+        "#362012",
+        "#A44E1E",
+        "#E3923C",
+        "#F6D49B"
+      ],
+      "style_tags": [
+        "liquid-glass",
+        "eclipse-halo",
+        "dark-mode",
+        "molten-amber",
+        "warm-minimal"
+      ],
+      "thumb": "thumbs/048.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 455403
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1199894
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 990990
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "049",
+      "slug": "iridescent-cloud-prism",
+      "dir_name": "049-iridescent-cloud-prism",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "虹彩云雾棱光",
+      "title_en": "Iridescent Cloud Prism",
+      "palette": [
+        "#F8F9FC",
+        "#C9D8F6",
+        "#DFCEF4",
+        "#F7E7C8",
+        "#D4E8F2"
+      ],
+      "style_tags": [
+        "aura-gradient",
+        "holographic-mist",
+        "light-mode",
+        "pastel-iridescent",
+        "frosted-acrylic"
+      ],
+      "thumb": "thumbs/049.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 292214
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1051634
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 633709
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "050",
+      "slug": "arctic-silver-monolith",
+      "dir_name": "050-arctic-silver-monolith",
+      "collection_id": "05",
+      "collection_slug": "liquid-glass-aurora",
+      "collection_zh": "液态玻璃与极光弥散渐变",
+      "collection_en": "Liquid Glass & Aurora Gradients",
+      "title_zh": "极昼银霜折影",
+      "title_en": "Arctic Silver Monolith",
+      "palette": [
+        "#0F1218",
+        "#232A36",
+        "#5A6B82",
+        "#A5B8CF",
+        "#D7E2F0"
+      ],
+      "style_tags": [
+        "frosted-glass",
+        "titanium-minimal",
+        "dark-mode",
+        "arctic-silver",
+        "apple-pro"
+      ],
+      "thumb": "thumbs/050.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 423203
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1168816
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 934088
+        }
+      },
+      "collection_zip_filename": "collection-05-liquid-glass-aurora.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-05-liquid-glass-aurora.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "051",
+      "slug": "rainy-night-tabby-lamp",
+      "dir_name": "051-rainy-night-tabby-lamp",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "雨夜台灯橘猫",
+      "title_en": "Rainy Night Tabby & Lamp",
+      "palette": [
+        "#1B2434",
+        "#35455C",
+        "#D98A4E",
+        "#F4CA86",
+        "#6B4C38"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "cozy-cat",
+        "rainy-night",
+        "warm-lamp",
+        "lofi-study"
+      ],
+      "thumb": "thumbs/051.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 682689
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1317042
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1473847
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "052",
+      "slug": "sunlit-calico-books",
+      "dir_name": "052-sunlit-calico-books",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "午后暖阳三花猫",
+      "title_en": "Sunlit Calico on Books",
+      "palette": [
+        "#F6EEDB",
+        "#E8C382",
+        "#C98552",
+        "#7E9472",
+        "#5C473B"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "cozy-cat",
+        "sunlit-desk",
+        "gouache",
+        "slow-living"
+      ],
+      "thumb": "thumbs/052.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 434394
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1154881
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 982158
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "053",
+      "slug": "midnight-vinyl-blackcat",
+      "dir_name": "053-midnight-vinyl-blackcat",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "深夜黑胶与黑猫",
+      "title_en": "Midnight Vinyl & Black Cat",
+      "palette": [
+        "#181A22",
+        "#3A2C26",
+        "#C88442",
+        "#EAC284",
+        "#4D6352"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "black-cat",
+        "vinyl-turntable",
+        "midnight-lofi",
+        "cozy-corner"
+      ],
+      "thumb": "thumbs/053.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 636179
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1294473
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1410104
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "054",
+      "slug": "matcha-tea-scottishfold",
+      "dir_name": "054-matcha-tea-scottishfold",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "热茶窗台折耳猫",
+      "title_en": "Warm Tea & Window Fold Cat",
+      "palette": [
+        "#293444",
+        "#556475",
+        "#C9B9A6",
+        "#DFC39B",
+        "#7A8C72"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "scottish-fold",
+        "rainy-window",
+        "hot-tea",
+        "hygge"
+      ],
+      "thumb": "thumbs/054.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 640727
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1280289
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1410549
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "055",
+      "slug": "attic-skylight-whitecat",
+      "dir_name": "055-attic-skylight-whitecat",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "阁楼天窗白猫",
+      "title_en": "Attic Skylight White Cat",
+      "palette": [
+        "#161F33",
+        "#3B4A66",
+        "#F2EFE9",
+        "#E5B472",
+        "#6E523D"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "white-cat",
+        "attic-study",
+        "starry-night",
+        "warm-lamp"
+      ],
+      "thumb": "thumbs/055.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 661647
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1292226
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1424045
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "056",
+      "slug": "autumn-desk-ragdoll",
+      "dir_name": "056-autumn-desk-ragdoll",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "秋日书桌布偶猫",
+      "title_en": "Autumn Desk Ragdoll",
+      "palette": [
+        "#F4E7D2",
+        "#DFAA56",
+        "#B66F42",
+        "#8E7565",
+        "#5C473C"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "ragdoll-cat",
+        "autumn-sunlight",
+        "ginkgo",
+        "study-desk"
+      ],
+      "thumb": "thumbs/056.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 618584
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1279182
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1320805
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "057",
+      "slug": "tokyo-rain-tuxedocat",
+      "dir_name": "057-tokyo-rain-tuxedocat",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "雨声书架奶牛猫",
+      "title_en": "Rainy Bookshelf Tuxedo Cat",
+      "palette": [
+        "#171E26",
+        "#2B4A3E",
+        "#8A5638",
+        "#E6BC73",
+        "#ECE8DF"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "tuxedo-cat",
+        "library-corner",
+        "bankers-lamp",
+        "rainy-night"
+      ],
+      "thumb": "thumbs/057.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 687841
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1376854
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1623285
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "058",
+      "slug": "morning-coffee-gingercat",
+      "dir_name": "058-morning-coffee-gingercat",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "晨光手冲与小橘",
+      "title_en": "Morning Pour-Over & Ginger Cat",
+      "palette": [
+        "#F8F2E4",
+        "#ECCD92",
+        "#D4884E",
+        "#8F9E7D",
+        "#6F5442"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "ginger-kitten",
+        "morning-coffee",
+        "leaf-shadow",
+        "gouache"
+      ],
+      "thumb": "thumbs/058.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 478037
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1173289
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1074779
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "059",
+      "slug": "starlight-balcony-silvercat",
+      "dir_name": "059-starlight-balcony-silvercat",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "星夜露台银渐层",
+      "title_en": "Starlight Study & Silver Tabby",
+      "palette": [
+        "#182136",
+        "#425475",
+        "#CFD5DC",
+        "#F0CA87",
+        "#7D6654"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "silver-shorthair",
+        "crescent-moon",
+        "paper-lantern",
+        "cozy-study"
+      ],
+      "thumb": "thumbs/059.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 708399
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1321510
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1480974
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "060",
+      "slug": "fireplace-study-siamese",
+      "dir_name": "060-fireplace-study-siamese",
+      "collection_id": "06",
+      "collection_slug": "midnight-cozy-cats",
+      "collection_zh": "深夜治愈猫猫与书房小角落",
+      "collection_en": "Midnight Cozy Cats & Study Nooks",
+      "title_zh": "壁炉暖灯暹罗猫",
+      "title_en": "Hearthlight Study & Siamese",
+      "palette": [
+        "#211917",
+        "#5C3526",
+        "#D67E3E",
+        "#F2CA91",
+        "#D8C8B4"
+      ],
+      "style_tags": [
+        "healing-illustration",
+        "siamese-cat",
+        "fireplace-glow",
+        "winter-cozy",
+        "cottage-study"
+      ],
+      "thumb": "thumbs/060.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 635191
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1274789
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1411413
+        }
+      },
+      "collection_zip_filename": "collection-06-midnight-cozy-cats.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-06-midnight-cozy-cats.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "061",
+      "slug": "lone-palm-pastel-dusk",
+      "dir_name": "061-lone-palm-pastel-dusk",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "暮色孤影棕榈",
+      "title_en": "Lone Palm Pastel Dusk",
+      "palette": [
+        "#F3C7C9",
+        "#F2B696",
+        "#C8B8CF",
+        "#4E838C",
+        "#2F3A40"
+      ],
+      "style_tags": [
+        "kodak-portra",
+        "fujifilm-teal-orange",
+        "lone-palm",
+        "pastel-dusk",
+        "coastal-minimal"
+      ],
+      "thumb": "thumbs/061.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 466452
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1003784
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1031820
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "062",
+      "slug": "rose-pool-ripples",
+      "dir_name": "062-rose-pool-ripples",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "粉紫泳池微澜",
+      "title_en": "Rose Pool Ripples",
+      "palette": [
+        "#58A4A6",
+        "#D9B8C9",
+        "#F3C3AC",
+        "#EFECE6",
+        "#356E75"
+      ],
+      "style_tags": [
+        "classic-chrome",
+        "pool-ripples",
+        "pastel-lavender",
+        "coastal-minimal",
+        "film-grain"
+      ],
+      "thumb": "thumbs/062.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 674529
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1340385
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1710324
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "063",
+      "slug": "pacific-highway-golden-hour",
+      "dir_name": "063-pacific-highway-golden-hour",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "海岸公路橘色黄昏",
+      "title_en": "Pacific Highway Golden Hour",
+      "palette": [
+        "#E59A69",
+        "#F4C9A4",
+        "#4A7D85",
+        "#768D91",
+        "#4A5258"
+      ],
+      "style_tags": [
+        "classic-negative",
+        "coastal-highway",
+        "golden-hour",
+        "teal-orange",
+        "cinematic-empty"
+      ],
+      "thumb": "thumbs/063.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 493524
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1024193
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1159763
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "064",
+      "slug": "terracotta-wall-palm-shadow",
+      "dir_name": "064-terracotta-wall-palm-shadow",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "暖陶白墙椰影",
+      "title_en": "Terracotta Wall Palm Shadow",
+      "palette": [
+        "#F2E7D8",
+        "#D69E82",
+        "#7AA8AE",
+        "#91837A",
+        "#C4B19C"
+      ],
+      "style_tags": [
+        "kodak-portra",
+        "palm-shadow",
+        "terracotta-wall",
+        "palm-springs",
+        "architectural-minimal"
+      ],
+      "thumb": "thumbs/064.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 426005
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 932302
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 950146
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "065",
+      "slug": "teal-pier-misty-dawn",
+      "dir_name": "065-teal-pier-misty-dawn",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "青蓝海栈道薄雾",
+      "title_en": "Teal Pier Misty Dawn",
+      "palette": [
+        "#5F999F",
+        "#F2CEB6",
+        "#DFC8BE",
+        "#B9A999",
+        "#3B666E"
+      ],
+      "style_tags": [
+        "fujifilm-minimal",
+        "wooden-pier",
+        "misty-dawn",
+        "teal-peach",
+        "serene-horizon"
+      ],
+      "thumb": "thumbs/065.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 436849
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 970087
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 997136
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "066",
+      "slug": "pastel-cabana-breeze",
+      "dir_name": "066-pastel-cabana-breeze",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "海岸白纱微风亭",
+      "title_en": "Pastel Cabana Breeze",
+      "palette": [
+        "#F5EFE6",
+        "#649EA3",
+        "#EBB594",
+        "#D8C9BA",
+        "#447078"
+      ],
+      "style_tags": [
+        "kodak-portra",
+        "sheer-curtain",
+        "coastal-cabana",
+        "summer-breeze",
+        "minimal-architecture"
+      ],
+      "thumb": "thumbs/066.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 389597
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 903941
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 853118
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "067",
+      "slug": "mint-diving-board-silence",
+      "dir_name": "067-mint-diving-board-silence",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "薄荷蓝跳板静谧",
+      "title_en": "Mint Diving Board Silence",
+      "palette": [
+        "#64B0AF",
+        "#F4ECE0",
+        "#E5B49A",
+        "#3F7C82",
+        "#C9BEB0"
+      ],
+      "style_tags": [
+        "classic-chrome",
+        "diving-board",
+        "turquoise-pool",
+        "mid-century-minimal",
+        "retro-summer"
+      ],
+      "thumb": "thumbs/067.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 527423
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1109357
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1328605
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "068",
+      "slug": "apricot-lighthouse-horizon",
+      "dir_name": "068-apricot-lighthouse-horizon",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "杏色灯塔远海",
+      "title_en": "Apricot Lighthouse Horizon",
+      "palette": [
+        "#F0BE9E",
+        "#DFB5BE",
+        "#437780",
+        "#F6F1EA",
+        "#2D5159"
+      ],
+      "style_tags": [
+        "kodak-portra",
+        "minimal-lighthouse",
+        "apricot-sunset",
+        "teal-sea",
+        "negative-space"
+      ],
+      "thumb": "thumbs/068.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 444626
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 943283
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1031342
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "069",
+      "slug": "coastal-balcony-sea-glow",
+      "dir_name": "069-coastal-balcony-sea-glow",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "临海露台暖光",
+      "title_en": "Coastal Balcony Sea Glow",
+      "palette": [
+        "#F5EFE7",
+        "#539299",
+        "#F0BA92",
+        "#C7B8A9",
+        "#3B6B73"
+      ],
+      "style_tags": [
+        "fujifilm-teal-orange",
+        "coastal-balcony",
+        "late-afternoon",
+        "sunlit-minimal",
+        "film-still"
+      ],
+      "thumb": "thumbs/069.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 460057
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 1015864
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1099032
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "070",
+      "slug": "lavender-tide-foam",
+      "dir_name": "070-lavender-tide-foam",
+      "collection_id": "07",
+      "collection_slug": "retro-fuji-coastal",
+      "collection_zh": "复古胶片富士青橙与海滨极简",
+      "collection_en": "Retro Fuji Film & Coastal Minimal",
+      "title_zh": "暮紫海岸白浪",
+      "title_en": "Lavender Tide Foam",
+      "palette": [
+        "#5A939A",
+        "#CFC2D4",
+        "#EBD4C4",
+        "#F6F2EC",
+        "#3E6D75"
+      ],
+      "style_tags": [
+        "kodak-portra",
+        "aerial-shoreline",
+        "lavender-dusk",
+        "seafoam-minimal",
+        "analog-calm"
+      ],
+      "thumb": "thumbs/070.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 481493
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 984624
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1090850
+        }
+      },
+      "collection_zip_filename": "collection-07-retro-fuji-coastal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-07-retro-fuji-coastal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "071",
+      "slug": "iced-matcha-latte-sketch",
+      "dir_name": "071-iced-matcha-latte-sketch",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "手绘冰抹茶拿铁",
+      "title_en": "Iced Matcha Latte Sketch",
+      "palette": [
+        "#FAF5EB",
+        "#8EA873",
+        "#C7D3B0",
+        "#E8DCC8",
+        "#6B5B4B"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "matcha-latte",
+        "ipad-journal",
+        "warm-paper"
+      ],
+      "thumb": "thumbs/071.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 562428
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 898706
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1235572
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "072",
+      "slug": "fluffy-strawberry-pancake",
+      "dir_name": "072-fluffy-strawberry-pancake",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "草莓舒芙蕾松饼",
+      "title_en": "Fluffy Strawberry Pancake",
+      "palette": [
+        "#FCF7EE",
+        "#E67F7A",
+        "#F2CF88",
+        "#D9A464",
+        "#8A6B54"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "strawberry-pancake",
+        "cafe-sketchbook",
+        "kawaii-soft"
+      ],
+      "thumb": "thumbs/072.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 574243
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 928569
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1267374
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "073",
+      "slug": "retro-cherry-purin",
+      "dir_name": "073-retro-cherry-purin",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "复古樱桃焦糖布丁",
+      "title_en": "Retro Cherry Purin",
+      "palette": [
+        "#FBF5EA",
+        "#F3D387",
+        "#A4643E",
+        "#D95D5B",
+        "#7E6B5E"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "cherry-purin",
+        "kissaten-retro",
+        "ipad-journal"
+      ],
+      "thumb": "thumbs/073.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 563611
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 914579
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1261857
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "074",
+      "slug": "honey-french-toast-morning",
+      "dir_name": "074-honey-french-toast-morning",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "蜂蜜黄油法式吐司",
+      "title_en": "Honey Butter French Toast",
+      "palette": [
+        "#FAF4E8",
+        "#E7B46A",
+        "#F5DC9B",
+        "#6D7B9B",
+        "#8C6545"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "french-toast",
+        "morning-cafe",
+        "warm-paper"
+      ],
+      "thumb": "thumbs/074.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 558131
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 894634
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1226833
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "075",
+      "slug": "matcha-roll-cake-tea",
+      "dir_name": "075-matcha-roll-cake-tea",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "抹茶生乳卷下午茶",
+      "title_en": "Matcha Roll Cake Tea",
+      "palette": [
+        "#FAF6EC",
+        "#8BA66E",
+        "#F5ECDB",
+        "#C9B79C",
+        "#6E5E4F"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "matcha-roll",
+        "afternoon-tea",
+        "cozy-journal"
+      ],
+      "thumb": "thumbs/075.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 556097
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 906621
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1242379
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "076",
+      "slug": "stationery-washi-fountain-pen",
+      "dir_name": "076-stationery-washi-fountain-pen",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "温柔手帐文具角落",
+      "title_en": "Stationery Washi & Fountain Pen",
+      "palette": [
+        "#FAF5EB",
+        "#E8C5B8",
+        "#B7C6AD",
+        "#D7B477",
+        "#7D6E62"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "stationery-flatlay",
+        "washi-tape",
+        "hobonichi-vibes"
+      ],
+      "thumb": "thumbs/076.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 568710
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 922271
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1266321
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "077",
+      "slug": "strawberry-cream-sando",
+      "dir_name": "077-strawberry-cream-sando",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "草莓奶油水果三明治",
+      "title_en": "Strawberry Cream Sando",
+      "palette": [
+        "#FCF7EE",
+        "#E37470",
+        "#F4E5CA",
+        "#97AE83",
+        "#8D6D58"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "fruit-sando",
+        "strawberry-cream",
+        "cafe-journal"
+      ],
+      "thumb": "thumbs/077.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 560102
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 901465
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1242186
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "078",
+      "slug": "peach-parfait-glass",
+      "dir_name": "078-peach-parfait-glass",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "白桃奶油圣代杯",
+      "title_en": "Peach Parfait Glass",
+      "palette": [
+        "#FBF6ED",
+        "#F4BFA9",
+        "#F5D9CE",
+        "#A7BD99",
+        "#8E7363"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "peach-parfait",
+        "pastel-dessert",
+        "ipad-journal"
+      ],
+      "thumb": "thumbs/078.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 553300
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 891002
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1238696
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "079",
+      "slug": "cinnamon-croissant-latte",
+      "dir_name": "079-cinnamon-croissant-latte",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "奶油可颂与拿铁",
+      "title_en": "Croissant & Latte Art",
+      "palette": [
+        "#FAF4E9",
+        "#DC9E57",
+        "#F2DA9B",
+        "#C8A98B",
+        "#7B5D47"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "croissant-latte",
+        "chamomile-morning",
+        "cozy-sketch"
+      ],
+      "thumb": "thumbs/079.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 589521
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 944821
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1296936
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "080",
+      "slug": "mont-blanc-chestnut-journal",
+      "dir_name": "080-mont-blanc-chestnut-journal",
+      "collection_id": "08",
+      "collection_slug": "japanese-journal-sweets",
+      "collection_zh": "日系手绘软萌甜品与文具手帐风",
+      "collection_en": "Japanese Illustrated Sweets & Stationery",
+      "title_zh": "栗子蒙布朗手帐时光",
+      "title_en": "Mont Blanc Chestnut Journal",
+      "palette": [
+        "#FAF4E8",
+        "#B3845B",
+        "#DFCBB3",
+        "#C7A78B",
+        "#6D4F3B"
+      ],
+      "style_tags": [
+        "japanese-illustration",
+        "watercolor-pencil",
+        "mont-blanc",
+        "linen-journal",
+        "autumn-cafe"
+      ],
+      "thumb": "thumbs/080.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 557492
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 898602
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1214732
+        }
+      },
+      "collection_zip_filename": "collection-08-japanese-journal-sweets.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-08-japanese-journal-sweets.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "081",
+      "slug": "obsidian-ridge-crescent",
+      "dir_name": "081-obsidian-ridge-crescent",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "曜石孤峰新月",
+      "title_en": "Obsidian Ridge & Silver Crescent",
+      "palette": [
+        "#04060A",
+        "#0E1526",
+        "#1E2738",
+        "#6C7A8E",
+        "#E8EEF5"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "minimalist-mountain",
+        "crescent-moon",
+        "midnight-mist",
+        "quiet-luxury"
+      ],
+      "thumb": "thumbs/081.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 295355
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 640578
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 665767
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "082",
+      "slug": "gold-star-trails-summit",
+      "dir_name": "082-gold-star-trails-summit",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "金丝星轨雪峰",
+      "title_en": "Gold-Thread Star Trails Summit",
+      "palette": [
+        "#050608",
+        "#161B24",
+        "#2F3847",
+        "#586170",
+        "#D9B878"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "star-trails",
+        "alpine-peak",
+        "champagne-gold",
+        "astrophotography-minimal"
+      ],
+      "thumb": "thumbs/082.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 493288
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 940016
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 1115873
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "083",
+      "slug": "midnight-dune-eclipse",
+      "dir_name": "083-midnight-dune-eclipse",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "午夜沙丘微蚀",
+      "title_en": "Midnight Dunes & Amber Eclipse",
+      "palette": [
+        "#060608",
+        "#171412",
+        "#3A3028",
+        "#8A6D4B",
+        "#D8A866"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "sand-dunes",
+        "lunar-eclipse",
+        "amber-rim-light",
+        "velvet-matte"
+      ],
+      "thumb": "thumbs/083.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 363038
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 724539
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 800246
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "084",
+      "slug": "silver-tide-lunar-path",
+      "dir_name": "084-silver-tide-lunar-path",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "银潮月路沧海",
+      "title_en": "Silver Tide & Lunar Path",
+      "palette": [
+        "#04070C",
+        "#0B1624",
+        "#203042",
+        "#7C90A6",
+        "#DCE6F2"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "midnight-sea",
+        "lunar-reflection",
+        "long-exposure",
+        "serene-horizon"
+      ],
+      "thumb": "thumbs/084.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 332779
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 663778
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 708867
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "085",
+      "slug": "misty-fjord-moon-arc",
+      "dir_name": "085-misty-fjord-moon-arc",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "雾峡玄月弧影",
+      "title_en": "Misty Fjord & Moon Phase Arc",
+      "palette": [
+        "#05080D",
+        "#121C29",
+        "#283546",
+        "#8B99AA",
+        "#EAEFF5"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "nordic-fjord",
+        "moon-phases",
+        "mirror-water",
+        "celestial-minimal"
+      ],
+      "thumb": "thumbs/085.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 320553
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 680642
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 713783
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "086",
+      "slug": "ink-ridge-stardust",
+      "dir_name": "086-ink-ridge-stardust",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "墨峦星尘微岚",
+      "title_en": "Ink Ridge & Subtle Stardust",
+      "palette": [
+        "#05070B",
+        "#111926",
+        "#232F40",
+        "#4A596E",
+        "#C6D3E3"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "ink-mountain",
+        "misty-layers",
+        "stardust-veil",
+        "east-asian-minimal"
+      ],
+      "thumb": "thumbs/086.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 306555
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 653044
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 700957
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "087",
+      "slug": "black-sand-coast-moon",
+      "dir_name": "087-black-sand-coast-moon",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "黑沙海岸弦月",
+      "title_en": "Black Sand Coast & Low Crescent",
+      "palette": [
+        "#040507",
+        "#14171D",
+        "#2B313B",
+        "#9AA3AE",
+        "#F0ECE2"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "black-sand-beach",
+        "icelandic-minimal",
+        "crescent-moon",
+        "monochrome-night"
+      ],
+      "thumb": "thumbs/087.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 305855
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 638018
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 668440
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "088",
+      "slug": "pine-ridge-aurora-whisper",
+      "dir_name": "088-pine-ridge-aurora-whisper",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "寒松暗脊微光",
+      "title_en": "Nocturne Pine Ridge & Aurora Whisper",
+      "palette": [
+        "#040809",
+        "#0D1A1C",
+        "#1F3638",
+        "#6C9C97",
+        "#D5E8E4"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "pine-silhouette",
+        "subtle-aurora",
+        "nordic-night",
+        "calm-tech"
+      ],
+      "thumb": "thumbs/088.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 327390
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 664014
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 715799
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "089",
+      "slug": "slate-peaks-gold-halo",
+      "dir_name": "089-slate-peaks-gold-halo",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "玄岩月环鎏金",
+      "title_en": "Slate Peaks & Burnished Gold Halo",
+      "palette": [
+        "#050507",
+        "#181A1F",
+        "#30343D",
+        "#9B8254",
+        "#E2C689"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "slate-mountains",
+        "gold-halo",
+        "sculptural-shadow",
+        "luxury-minimal"
+      ],
+      "thumb": "thumbs/089.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 322310
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 662455
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 686079
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "090",
+      "slug": "silent-glacier-twilight",
+      "dir_name": "090-silent-glacier-twilight",
+      "collection_id": "09",
+      "collection_slug": "dark-moon-peaks",
+      "collection_zh": "极简暗黑山峦与月相星轨",
+      "collection_en": "OLED Dark Peaks & Lunar Trails",
+      "title_zh": "静谧冰原蓝夜",
+      "title_en": "Silent Glacier Midnight Blue",
+      "palette": [
+        "#040812",
+        "#0D1B30",
+        "#1E3452",
+        "#6A86A8",
+        "#DDE8F5"
+      ],
+      "style_tags": [
+        "oled-dark",
+        "prussian-blue",
+        "glacial-valley",
+        "frosted-ridge",
+        "nocturne-minimal"
+      ],
+      "thumb": "thumbs/090.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 357052
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 695906
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 769315
+        }
+      },
+      "collection_zip_filename": "collection-09-dark-moon-peaks.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-09-dark-moon-peaks.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "091",
+      "slug": "glass-conservatory-morning",
+      "dir_name": "091-glass-conservatory-morning",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "晨雾柔光花房",
+      "title_en": "Morning Mist Glass Conservatory",
+      "palette": [
+        "#FAF6F0",
+        "#EFE4D6",
+        "#DCE4DC",
+        "#A9B8AA",
+        "#E8CBB4"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "glass-conservatory",
+        "soft-morning-light",
+        "botanical-mist",
+        "ipad-journal"
+      ],
+      "thumb": "thumbs/091.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 340588
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 820364
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 771015
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "092",
+      "slug": "levitating-crystal-lake",
+      "dir_name": "092-levitating-crystal-lake",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "悬浮水晶镜湖",
+      "title_en": "Levitating Crystal Mirror Lake",
+      "palette": [
+        "#F7EAEF",
+        "#E6C7D8",
+        "#C8C6E2",
+        "#9EA9CE",
+        "#FBF5F2"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "floating-crystal",
+        "pink-mirror-lake",
+        "pastel-surreal",
+        "iridescent"
+      ],
+      "thumb": "thumbs/092.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 330372
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 785125
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 735141
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "093",
+      "slug": "pink-violet-cloud-stairs",
+      "dir_name": "093-pink-violet-cloud-stairs",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "粉紫云端之阶",
+      "title_en": "Pink-Violet Cloud Staircase",
+      "palette": [
+        "#F8F2F4",
+        "#EBCAD6",
+        "#C9B9DB",
+        "#A6B2D8",
+        "#EAE0D7"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "cloud-stairs",
+        "liminal-architecture",
+        "pastel-violet",
+        "serene-surreal"
+      ],
+      "thumb": "thumbs/093.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 365884
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 846847
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 811277
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "094",
+      "slug": "marble-arch-cloud-portal",
+      "dir_name": "094-marble-arch-cloud-portal",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "汉白玉云端之门",
+      "title_en": "Marble Arch Cloud Portal",
+      "palette": [
+        "#F9F5F0",
+        "#F1D4C2",
+        "#D7E3F0",
+        "#B5C9DF",
+        "#E6DCD1"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "cloud-portal",
+        "marble-arch",
+        "mirror-water",
+        "ethereal-dawn"
+      ],
+      "thumb": "thumbs/094.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 332466
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 773554
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 707160
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "095",
+      "slug": "opal-atrium-water-lily",
+      "dir_name": "095-opal-atrium-water-lily",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "蛋白石柔光水庭",
+      "title_en": "Opal Light Atrium & Still Water",
+      "palette": [
+        "#F9F7F3",
+        "#EAE4DC",
+        "#D5E0DD",
+        "#B7C5BE",
+        "#EEDBCE"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "soft-atrium",
+        "water-caustics",
+        "white-lotus",
+        "quiet-sanctuary"
+      ],
+      "thumb": "thumbs/095.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 409951
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 855282
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 889563
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "096",
+      "slug": "lavender-horizon-prism",
+      "dir_name": "096-lavender-horizon-prism",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "薰衣草棱镜海平线",
+      "title_en": "Lavender Horizon & Floating Prism",
+      "palette": [
+        "#F4EEF7",
+        "#DECDE8",
+        "#EFCBD7",
+        "#BCC7E4",
+        "#FAF6FA"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "floating-prism",
+        "lavender-sea",
+        "soft-refraction",
+        "pastel-twilight"
+      ],
+      "thumb": "thumbs/096.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 319404
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 776880
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 716514
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "097",
+      "slug": "mist-stairway-white-rose",
+      "dir_name": "097-mist-stairway-white-rose",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "雾阶白蔷薇花廊",
+      "title_en": "Misty Stairway & White Rose Hall",
+      "palette": [
+        "#FAF8F4",
+        "#ECE7DF",
+        "#D8DFD8",
+        "#BAC3B8",
+        "#E6D5CC"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "mist-stairway",
+        "white-rose",
+        "frosted-conservatory",
+        "poetic-editorial"
+      ],
+      "thumb": "thumbs/097.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 354850
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 791165
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 765218
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "098",
+      "slug": "pearl-moon-glass-dome",
+      "dir_name": "098-pearl-moon-glass-dome",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "珍珠月色玻璃穹顶",
+      "title_en": "Pearl Moon Glass Dome",
+      "palette": [
+        "#F6EEF2",
+        "#E4CED9",
+        "#C5C3DC",
+        "#E9D9C8",
+        "#9CA2BC"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "glass-dome",
+        "pastel-dusk",
+        "botanical-sanctuary",
+        "soft-glow"
+      ],
+      "thumb": "thumbs/098.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 340424
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 816930
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 767025
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "099",
+      "slug": "sky-mirror-colonnade",
+      "dir_name": "099-sky-mirror-colonnade",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "天空镜面拱廊",
+      "title_en": "Sky Mirror Colonnade",
+      "palette": [
+        "#FAF6F2",
+        "#EBE2DA",
+        "#D4E1EE",
+        "#ECCDD4",
+        "#C2CCD9"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "mirror-colonnade",
+        "flooded-arches",
+        "pastel-sky",
+        "architectural-calm"
+      ],
+      "thumb": "thumbs/099.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 363753
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 807020
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 755007
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    },
+    {
+      "id": "100",
+      "slug": "iridescent-silk-cloud-gate",
+      "dir_name": "100-iridescent-silk-cloud-gate",
+      "collection_id": "10",
+      "collection_slug": "dreamcore-minimal",
+      "collection_zh": "柔光花房与超现实梦境",
+      "collection_en": "Soft Glasshouse & Dreamcore Minimal",
+      "title_zh": "极光丝绸云门",
+      "title_en": "Iridescent Silk & Cloud Gate",
+      "palette": [
+        "#FBF7F5",
+        "#F2D5D9",
+        "#D7D2EA",
+        "#C9DFEE",
+        "#F0E0C8"
+      ],
+      "style_tags": [
+        "dreamcore-minimal",
+        "cloud-gate",
+        "iridescent-silk",
+        "sunlit-clouds",
+        "dreamscape-finale"
+      ],
+      "thumb": "thumbs/100.webp",
+      "devices": {
+        "phone": {
+          "filename": "phone_1290x2796.jpg",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 328405
+        },
+        "ipad_journal": {
+          "filename": "ipad_journal_2732x2048.jpg",
+          "width": 2732,
+          "height": 2048,
+          "bytes": 784285
+        },
+        "desktop": {
+          "filename": "desktop_3840x2160.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 735105
+        }
+      },
+      "collection_zip_filename": "collection-10-dreamcore-minimal.zip",
+      "collection_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/collection-10-dreamcore-minimal.zip",
+      "complete_zip_url": "https://github.com/ffffhx/ins-minimalist-wallpapers-100/releases/download/v1.0.0/ins-minimalist-wallpapers-100-complete.zip"
+    }
+  ]
+}
